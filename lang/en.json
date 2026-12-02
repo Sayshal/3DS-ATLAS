@@ -7507,7 +7507,7 @@
   "PEDDLER.Config.ArchetypeSwapDone": "Shop settings were saved and the dialogue tree was replaced.",
   "PEDDLER.Config.ArchetypeSwapTitle": "Apply Archetype?",
   "PEDDLER.Config.BackdropImage": "Backdrop Image",
-  "PEDDLER.Config.BackdropImageHint": "An image used as this shop's backdrop. Leave blank for the theme default.",
+  "PEDDLER.Config.BackdropImageHint": "An image that replaces the theme's room behind the shopkeeper. Leave blank for the theme default.",
   "PEDDLER.Config.BackRoomDiscovery": "Discovery",
   "PEDDLER.Config.BackRoomDiscoveryHint": "Unlocks once the buyer has visited this shop at least this many times. Leave blank to turn off.",
   "PEDDLER.Config.BackRoomGoodwill": "Goodwill",
