@@ -1,3 +1,7 @@
 ## New Features
 
 - Add/Update keys for: Peddler
+
+## Changes
+
+- Updated the pt-BR translation for Hero Mancer (thanks @Kharmans).
