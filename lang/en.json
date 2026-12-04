@@ -11320,7 +11320,7 @@
   "SPELLBOOK.Approval.SkipTime": "Skip Time",
   "SPELLBOOK.Approval.SkipTimeHint": "Approve the copy without advancing world time.",
   "SPELLBOOK.Approval.Title": "Spell Copy Request: {name}",
-  "SPELLBOOK.Assist.Badge": "Level Up Assist · {count} to do",
+  "SPELLBOOK.Assist.Badge": "Level Up Assist",
   "SPELLBOOK.Assist.Blocked": "{name} not saved. See the conflicts in the Level Up Assist.",
   "SPELLBOOK.Assist.Change.book": "Copied",
   "SPELLBOOK.Assist.Change.dropped": "Unprepared",
