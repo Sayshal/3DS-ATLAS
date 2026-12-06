@@ -10949,7 +10949,7 @@
   "ROLLCALL.Settings.DockScale.Name": "Dock Scale",
   "ROLLCALL.Settings.DockStacks.Hint": "Groups and summons share one dock card.",
   "ROLLCALL.Settings.DockStacks.Name": "Stack Groups and Summons",
-  "ROLLCALL.Settings.DockTextScale.Hint": "Size of names, health labels and initiative on dock cards on all your devices.",
+  "ROLLCALL.Settings.DockTextScale.Hint": "Size of health labels, initiative and badges on dock cards on all your devices.",
   "ROLLCALL.Settings.DockTextScale.Name": "Dock Text Size",
   "ROLLCALL.Settings.DockTuck.Always": "Always",
   "ROLLCALL.Settings.DockTuck.Crowded": "When Crowded",
