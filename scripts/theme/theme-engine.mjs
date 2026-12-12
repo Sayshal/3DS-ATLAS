@@ -185,11 +185,11 @@ ${btnDisabledSel} {
   --button-hover-text-color: var(--button-text-color);
 }
 ${checkSel} {
-  --checkbox-background-color: var(--${ns}-border-light);
+  --checkbox-background-color: var(--${ns}-text-dim);
   --checkbox-border-color: var(--${ns}-border);
   --checkbox-checked-color: var(--${ns}-primary);
   --checkbox-checkmark-color: var(--${ns}-text-on-color);
-  --checkbox-disabled-color: var(--${ns}-text-dim);
+  --checkbox-disabled-color: var(--${ns}-border);
 }
 ${checkBeforeSel} {
   font-weight: 400;
