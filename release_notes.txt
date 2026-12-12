@@ -1,3 +1,7 @@
 ## New Features
 
-- Add/Update keys for: Roll Call
+- Add/Update keys for: Bondsmith
+
+## Bug Fixes
+
+- Unchecked checkboxes are visible under dark ATLAS themes, and disabled checkboxes use the theme border color.

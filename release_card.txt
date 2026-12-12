@@ -1,3 +1,7 @@
 ## New Features
 
-- Add/Update keys for: Roll Call
+- Add/Update keys for: Bondsmith
+
+## Bug Fixes
+
+- 1 bug squashed
