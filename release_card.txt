@@ -1,7 +1,4 @@
 ## New Features
 
-- Add/Update keys for: Bondsmith
-
-## Bug Fixes
-
-- 1 bug squashed
+- A Patreon Support row appears at the top of each 3DS module's settings for the GM, and is hidden when any premium 3DS module is active.
+- Add/Update keys for: Glyph
