@@ -52,3 +52,8 @@
     color: var(--atlas-text-dim);
   }
 }
+
+.atlas-support button img {
+  height: 1.25em;
+  border: none;
+}
