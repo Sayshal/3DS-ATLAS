@@ -1,4 +1,5 @@
 ## New Features
 
-- A Patreon Support row appears at the top of each 3DS module's settings for the GM, and is hidden when any premium 3DS module is active.
-- Add/Update keys for: Glyph
+- Add/Update keys for: ATLAS, Calendaria, Roll Call
+- Every theme preset now has Caution and Info colors, editable in the theme editor.
+- The theme editor contrast check now covers Caution and Info against the background.
