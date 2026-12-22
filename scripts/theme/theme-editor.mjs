@@ -19,7 +19,9 @@ const CONTRAST_CHECKS = [
   ['accent', 'bgLighter', 3],
   ['error', 'bg', 3],
   ['warning', 'bg', 3],
-  ['success', 'bg', 3]
+  ['success', 'bg', 3],
+  ['caution', 'bg', 3],
+  ['info', 'bg', 3]
 ];
 
 /** Two-pane editor for a single custom theme: color controls beside a live preview, saved as each color is committed. */
