@@ -1939,6 +1939,7 @@
   "CALENDARIA.Scene.ClimateZoneOverride.NoZones": "Seu calendário não possui zonas climáticas.",
   "CALENDARIA.Scene.DarknessSync.Hint": "Substitua a configuração global para sincronizar o nível de escuridão desta cena com a posição do sol.",
   "CALENDARIA.Scene.DarknessSync.Name": "Sincronizar Escuridão com Tempo",
+  "CALENDARIA.Scene.DisableAutomation": "Desabilitar Todas as Automações",
   "CALENDARIA.Scene.FxAboveDarknessOverride.Hint": "Substituir a configuração global de Acima da Escuridão para esta cena.",
   "CALENDARIA.Scene.FxAboveDarknessOverride.Name": "Efeitos Climáticos Acima da Escuridão",
   "CALENDARIA.Scene.FxBackgroundOverride.Hint": "Substituir a configuração global do plano de fundo das partículas para esta cena.",
