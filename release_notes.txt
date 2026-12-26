@@ -1,5 +1,3 @@
 ## New Features
 
-- Add/Update keys for: ATLAS, Calendaria, Roll Call
-- Every theme preset now has Caution and Info colors, editable in the theme editor.
-- The theme editor contrast check now covers Caution and Info against the background.
+- Add/Update keys for: Calendaria, Glyph, Hero Mancer, Interlude
