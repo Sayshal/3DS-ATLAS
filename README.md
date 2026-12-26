@@ -1,8 +1,8 @@
 # 3DS:ATLAS
 
-**A**pplication **T**oolkit, **L**ibraries, **A**PIs & **S**ervices. The one dependency behind every 3 Death Saves module.
+![3DS:ATLAS](https://wiki.3deathsaves.com/3ds-atlas/banner.png)
 
-![3DS:ATLAS Hero](https://wiki.3deathsaves.com/3ds-atlas/hero.png)
+**A**pplication **T**oolkit, **L**ibraries, **A**PIs & **S**ervices. Holding up 3 Death Saves.
 
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/3ds-atlas?style=for-the-badge)
 ![GitHub Downloads](<https://img.shields.io/github/downloads/Sayshal/3ds-atlas/module.zip?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&label=Downloads%20(Total)&color=ff144f>)
@@ -10,6 +10,8 @@
 [![Discord](https://dcbadge.limes.pink/api/server/PzzUwU9gdz)](https://discord.gg/PzzUwU9gdz)
 
 ---
+
+![3DS:ATLAS Hero](https://wiki.3deathsaves.com/3ds-atlas/hero.png)
 
 ## What It Does
 
