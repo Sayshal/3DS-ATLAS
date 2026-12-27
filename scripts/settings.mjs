@@ -54,6 +54,7 @@ export default class ATLASSettings {
     game.settings.register(MODULE.ID, SETTINGS.CUSTOM_THEMES, { scope: 'client', config: false, type: new ObjectField({ initial: {} }) });
     game.settings.register(MODULE.ID, SETTINGS.SEEN_VERSIONS, { scope: 'world', config: false, type: new ObjectField({ initial: {} }) });
     game.settings.register(MODULE.ID, SETTINGS.NOTIFIED_AVAILABLE, { scope: 'world', config: false, type: new ObjectField({ initial: {} }) });
+    game.settings.register(MODULE.ID, SETTINGS.SUPPORT_DISMISSED, { scope: 'user', config: false, type: new BooleanField({ initial: false }) });
     game.settings.registerMenu(MODULE.ID, 'themeConfig', {
       name: 'ATLAS.Theme.MenuName',
       label: 'ATLAS.Theme.MenuLabel',

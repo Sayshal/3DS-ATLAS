@@ -11,7 +11,8 @@ export const SETTINGS = {
   CHANGELOGGER: 'changelogger',
   SEEN_VERSIONS: 'seenVersions',
   NOTIFIED_AVAILABLE: 'notifiedAvailable',
-  PRIMARY_GM: 'primaryGM'
+  PRIMARY_GM: 'primaryGM',
+  SUPPORT_DISMISSED: 'supportDismissed'
 };
 
 /** @enum {string} Custom hook event names dispatched by ATLAS */

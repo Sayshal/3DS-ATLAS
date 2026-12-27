@@ -1,4 +1,5 @@
 import { MODULE } from '../constants.mjs';
+import { dismissSupport, PATREON_URL, showsSupport } from '../support.mjs';
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -36,20 +37,22 @@ export default class UpdateNotice extends HandlebarsApplicationMixin(Application
     id: 'atlas-update-notice',
     classes: ['atlas', 'atlas-update-notice'],
     window: { title: 'ATLAS.Update.Title', icon: 'fas fa-bullhorn' },
-    position: { width: 680, height: 'auto' }
+    position: { width: 680, height: 'auto' },
+    actions: { dismissSupport }
   };
 
   /** @inheritdoc */
   static PARTS = {
     tabs: { template: `modules/${MODULE.ID}/templates/update-notice/tabs.hbs` },
-    content: { template: `modules/${MODULE.ID}/templates/update-notice/content.hbs` }
+    content: { template: `modules/${MODULE.ID}/templates/update-notice/content.hbs` },
+    support: { template: `modules/${MODULE.ID}/templates/update-notice/support.hbs` }
   };
 
   /** @inheritdoc */
   async _prepareContext() {
     const tabs = this.#changed.map((c) => ({ key: c.id, label: `${c.title} ${c.version}`, active: c.id === this.#active }));
     const active = { notesHtml: renderMarkdown(this.#changed.find((c) => c.id === this.#active)?.notes) };
-    return { tabs, active };
+    return { tabs, active, patreonUrl: showsSupport() ? PATREON_URL : null };
   }
 
   /** @inheritdoc */
