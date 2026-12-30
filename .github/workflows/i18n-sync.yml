@@ -13,5 +13,5 @@ jobs:
     steps:
       - name: Trigger 3DS Localization Hub sync
         run: |
-          curl -sf -X POST https://i18n.3deathsaves.com/api/sync \
+          curl -sS --fail-with-body -X POST https://i18n.3deathsaves.com/api/sync \
             -H "x-sync-secret: ${{ secrets.SYNC_SECRET }}"
