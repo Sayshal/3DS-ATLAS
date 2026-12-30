@@ -1,3 +1,9 @@
 ## New Features
 
-- Add/Update keys for: Calendaria, Glyph, Hero Mancer, Interlude
+- Add a "Don't show again" button to the update window Patreon line and the Patreon Support settings row. It hides both permanently for that user.
+- Add a Patreon line and link to the bottom of the update window. Only GMs see it. It is hidden while any premium module is active.
+- Add/Update keys for: ATLAS, Minstrel
+
+## Changes
+
+- Reword the Patreon Support settings hint to say any tier includes every premium module.

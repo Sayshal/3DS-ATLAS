@@ -1,3 +1,5 @@
 ## New Features
 
-- Add/Update keys for: Calendaria, Glyph, Hero Mancer, Interlude
+- Add a "Don't show again" button to the update window Patreon line and the Patreon Support settings row.
+- Add a Patreon line and link to the bottom of the update window.
+- Add/Update keys for: ATLAS, Minstrel
